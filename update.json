@@ -1,1 +1,1 @@
-{"versionCode": 100, "versionName": "2.89", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "日志加密升级：RSA-4096 + AES-256-GCM（SG2），修复应用内更新"}
+{"versionCode": 101, "versionName": "2.90", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "修复其他机型测试启动：Android 10 虚拟副屏采集 + 无障碍能力校验；ADB 配对引导"}
