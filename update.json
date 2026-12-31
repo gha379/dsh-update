@@ -1,1 +1,1 @@
-{"versionCode": 98, "versionName": "2.87", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "优化测试流程，提升稳定性"}
+{"versionCode": 100, "versionName": "2.89", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "日志加密升级：RSA-4096 + AES-256-GCM（SG2），修复应用内更新"}
