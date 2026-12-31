@@ -1,1 +1,1 @@
-{"versionCode": 102, "versionName": "2.91", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "运行日志页改为直接显示并复制 SG2 密文（可外部解码最新失败日志），旧 H7 日志不再混入"}
+{"versionCode": 103, "versionName": "2.92", "apk": "https://gha379.github.io/dsh-update/test.apk", "notes": "2.92 更新：检测更新在已是最新版本时显示当前版本更新公告；找到新版本时同时显示可复制的下载网址，应用内更新失败可直接复制网址到浏览器下载；提供 GitHub 站点备用下载。"}
